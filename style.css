@@ -6,18 +6,18 @@ Swap these to re-skin the site for the next dental client.
 */
 
 :root {
-  --color-accent: #c8371f;
-  --color-accent-hover: #a32a16;
-  --color-accent-soft: #fdeee8;
+  --color-accent: #14796a;
+  --color-accent-hover: #0f5c51;
+  --color-accent-soft: #e2f4f1;
   --color-sun: #f4b63f;
-  --color-sun-soft: #fff6e0;
+  --color-sun-soft: #eaf4f8;
   --color-coral: #c8371f;
   --color-coral-soft: #fdeee8;
-  --color-sky: #2f7fa8;
+  --color-sky: #428eb7;
   --color-sky-soft: #dff1fa;
   --color-text: #2b4058;
   --color-muted: #55677a;
-  --color-heading: #16324f;
+  --color-heading: #1a3d50;
   --color-border: #dfe5ea;
   --color-white: #fff;
   --font-main: "Nunito", system-ui, sans-serif;
@@ -245,6 +245,10 @@ section[id],
     linear-gradient(var(--color-heading), var(--color-heading)) 0 0 / 100% 5px no-repeat,
     repeating-linear-gradient(90deg, #8a6a48 0 16px, transparent 16px 40px) 0 5px / 100% 9px no-repeat,
     #d9c7a6;
+}
+
+.accent--red {
+  color: var(--color-coral);
 }
 
 .checks {
@@ -506,18 +510,9 @@ nav {
 }
 
 .nav__logo--img {
-  width: 56px;
-  height: 56px;
-}
-
-.nav__logo--name {
-  font-family: var(--font-heading);
-  font-weight: 800;
-}
-
-.nav__logo--sub {
-  letter-spacing: 0;
-  font-size: 13px;
+  width: 310px;
+  height: auto;
+  display: block;
 }
 
 /* 
@@ -940,6 +935,7 @@ DR. RUELF ↓
 }
 
 .doctor__img {
+  border: 8px solid var(--color-accent);
   display: block;
   border-radius: 50%;
 }
@@ -971,7 +967,7 @@ EMERGENCY SIGNAL (HOME) ↓
   align-items: center;
   padding: 32px;
   border-radius: 16px;
-  background-color: var(--color-accent-soft);
+  background-color: var(--color-coral-soft);
 }
 
 .signal__light {
@@ -999,6 +995,22 @@ EMERGENCY SIGNAL (HOME) ↓
   50% {
     background-color: #5b2a2a;
   }
+}
+
+.signal__btns .btn {
+  background-color: var(--color-coral);
+  border-color: var(--color-coral);
+}
+
+.signal__btns .btn--outline {
+  background-color: transparent;
+  color: var(--color-coral);
+}
+
+.signal__btns .btn:hover {
+  background-color: #a32a16;
+  border-color: #a32a16;
+  color: var(--color-white);
 }
 
 .signal__text {
@@ -1258,7 +1270,7 @@ EMERGENCIES ↓
   font-size: 28px;
   color: var(--color-heading);
   padding-bottom: 12px;
-  border-bottom: 4px solid var(--color-accent);
+  border-bottom: 4px solid var(--color-coral);
 }
 
 .emergency__steps {
@@ -1271,7 +1283,7 @@ EMERGENCIES ↓
 
 .emergency__steps li::marker {
   font-weight: 800;
-  color: var(--color-accent);
+  color: var(--color-coral);
 }
 
 .emergency__note {
@@ -1695,8 +1707,8 @@ footer .container {
   padding-right: 32px;
 }
 
-.footer__logo--name {
-  font-family: var(--font-heading);
+.footer__logo--img {
+  width: 260px;
 }
 
 .footer__title {
@@ -1762,6 +1774,10 @@ MOBILE RESPONSIVENESS ↓
   .section__title,
   .page__header--text .section__title {
     font-size: 40px;
+  }
+
+  .nav__logo--img {
+    width: 260px;
   }
 
   .nav__link {
@@ -2016,16 +2032,7 @@ MOBILE RESPONSIVENESS ↓
   }
 
   .nav__logo--img {
-    width: 48px;
-    height: 48px;
-  }
-
-  .nav__logo--name {
-    font-size: 20px;
-  }
-
-  .nav__logo--sub {
-    font-size: 12px;
+    width: 240px;
   }
 
   .quick__list {
